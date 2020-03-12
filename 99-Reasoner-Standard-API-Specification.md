@@ -7,10 +7,14 @@
     
 - /query
     - POST requests
-    - Request body consists of JSON representation of a knowledge graph
+    - Request body consists of JSON representation of a query graph
+        - The query graph is made up of an array of nodes and an array of edges, each of which
+          will contain both internal and external node and edge identifiers, with external identifiers
+          conforming to the Biolink entity and model terminology.
+        - The query may also contain options such as number of results to return, or number
+          of results to return per page.
     - "Answer" consists of KnowledgeGraph object containing relevant nodes
-      and edges in the form of JSON-LD
-    - Query can also contain options, but those are optional at this point
+       and edges in the form of JSON-LD
 
 ## Input
 - QueryGraph specifying the target relationships to search
