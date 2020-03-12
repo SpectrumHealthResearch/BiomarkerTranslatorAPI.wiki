@@ -1,9 +1,9 @@
 1. Create Swagger/OpenAPI _.yaml_ file.
 1. Prepare technology stack for production deployment.
-1. Reformat data into graph db to create nodes for diseases, drugs etc. **WE MAY STAY WITH RDBMS**
+1. Reformat data into normalized graph or relational database create nodes for diseases, drugs etc.
     - Need to define general (type) and specific (relation) edge
       types for use in query and return graph node bindings and edge bindings
-    - Format so that we can return the exact data needed for the KnowledgeGraph
+    - Format to return the exact data needed for the KnowledgeGraph
         - Node: id, uri, name, type, description, symbol, node attributes
         - Edge: id, type, relation, source id, target id, defined date/time,
           source, confidence, weight?, publications, evidence type, qualifiers,
