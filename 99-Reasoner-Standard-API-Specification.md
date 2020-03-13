@@ -8,8 +8,10 @@
 - /query
     - POST requests
     - Request body consists of JSON representation of a query graph
-    - "Answer" consists of KnowledgeGraph object containing relevant nodes
-       and edges in the form of JSON-LD
+    - "Answer" consists of Message object which includes node and edge bindings
+      linking the query graph to the KnowledgeGraph output, as well as the KnowledgeGraph 
+      object itself which contains relevant node and edge information in the form of JSON-LD
+    - Response also contains various metadata
 
 ## Input
 - QueryGraph specifying the target relationships to search
@@ -24,11 +26,11 @@
 ## Output
 - Return the QueryGraph
 - Return edge bindings and node bindings
-    - This consists of mappings between QueryGraph edges/nodes and KnowledgeGraph edges/nodes
+    - This consists of mappings between QueryGraph internal edge and node IDs and KnowledgeGraph edge/node IDs
 - Return actual edges and nodes
     - Details about the edges and nodes that answer the query
+- If requested, return URL for access to the remote knowledge graph; requires credentials sent in query
 
 ## Notes
-- Nodes and edges need to have ids internal to the result graph, and possibly also
+- Nodes and edges need to have ids internal to the query and result graphs, as well as
   ids within the underlying storage graph
-- Are there standard relationships that the ARAs will use to query (biolink)?
