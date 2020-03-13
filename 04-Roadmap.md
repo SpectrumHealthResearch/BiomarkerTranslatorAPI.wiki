@@ -1,6 +1,7 @@
 1. Create Swagger/OpenAPI _.yaml_ file, update as API progresses to meet the Reasoner Standard.
 1. Prepare technology stack for production deployment.
 1. Reformat data into normalized graph or relational database, create nodes for diseases, drugs etc.
+    - ReasonerStandardAPI specifies that neo4j is the current default
     - Verify that nodes and edges are labeled according to biolink specifications
     - Define general (type) and specific (relation) edge
       types for use in query and return graph node bindings and edge bindings
