@@ -31,3 +31,5 @@
     - Return KnowledgeGraph
         - Node list
         - Edge list
+1. May create a "/predicates" endpoint to return supported relationship types between two
+   node types as specified by a GET request query.
