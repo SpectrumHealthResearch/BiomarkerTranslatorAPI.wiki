@@ -29,7 +29,8 @@
     - This consists of mappings between QueryGraph internal edge and node IDs and KnowledgeGraph edge/node IDs
 - Return actual edges and nodes
     - Details about the edges and nodes that answer the query
-- If requested, return URL for access to the remote knowledge graph; requires credentials sent in query
+- Return URL for the remote knowledge graph, as well as any credentials (username/password)
+  needed for access
 
 ## Notes
 - Nodes and edges need to have ids internal to the query and result graphs, as well as
